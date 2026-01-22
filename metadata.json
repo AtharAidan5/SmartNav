@@ -1,0 +1,7 @@
+{
+  "name": "UPM SmartNav",
+  "description": "An intelligent campus navigation system that combines real-time bus tracking, AI-powered route optimization, and smart campus mapping for university students.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
